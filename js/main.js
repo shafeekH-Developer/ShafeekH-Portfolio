@@ -15,12 +15,11 @@ document.addEventListener('DOMContentLoaded', () => {
    * 1. Typing Animation
    * ------------------------------------------------------------- */
   const typingElement = document.getElementById('typingText');
-  const roles = [
-    'Front-End Developer',
+   const roles = [
     'Full-Stack Developer',
-    'React & Flask Developer',
-    'Responsive Web Designer',
-    'Python Developer'
+    'React & Node.js Developer',
+    'Python & Flask Developer',
+    'PostgreSQL & MongoDB'
   ];
   
   let roleIndex = 0;
